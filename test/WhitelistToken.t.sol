@@ -27,7 +27,6 @@ contract WhitelistTokenTest is Test {
     function test_sendToWhitelisted() public {
         token.setWhitelist(address(0x1234), true);
 
-        
         address to = address(0x1234);
         uint256 amount = 100;
 
@@ -36,7 +35,7 @@ contract WhitelistTokenTest is Test {
 
     function test_sendFromWhitelisted() public {
         token.setWhitelist(address(this), true);
-        
+
         address to = address(0x1234);
         uint256 amount = 100;
 
